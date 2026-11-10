@@ -275,4 +275,4 @@ An interactive, dark-mode vector diagram of the complete internal architectureâ€
 ## Author & License
 
 * **Author:** Prakhar Chaurasia ([GitHub Profile](https://github.com/16chaurasiaprakhar-stack))
-* **License:** Licensed under the [MIT License](LICENSE).
+* **License:** Licensed under the [MIT License](LICENSE). 
