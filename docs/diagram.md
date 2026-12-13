@@ -1,0 +1,1 @@
+[![Architecture diagram of 16chaurasiaprakhar-stack/async-fifo-systemverilog](https://gitdiagram.com/16chaurasiaprakhar-stack/async-fifo-systemverilog/diagram.png)](https://gitdiagram.com/16chaurasiaprakhar-stack/async-fifo-systemverilog?utm_source=readme&utm_medium=picture)
